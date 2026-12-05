@@ -1,0 +1,20 @@
+{
+  "name": "onnx_asr",
+  "package": "onnx-asr",
+  "version": "1.0.0",
+  "title": "مكتبة onnx_asr — مكتبة onnx_asr للغة APL للغة APL",
+  "description": "مكتبة onnx_asr للغة APL. كلمات عربية للغة APL تلف حزمة onnx_asr.",
+  "entry": "onnx_asr_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "onnx-asr"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "onnx_asr"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-onnx_asr"
+}
